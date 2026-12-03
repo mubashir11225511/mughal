@@ -1,14 +1,4 @@
-HOSPITAL MANAGEMENT SYSTEM - STUDENT LEVEL VERSION
-
-How to run:
-1. Extract the ZIP file.
-2. Open the HospitalManagementSystem_Student folder in VS Code.
-3. Open Terminal > New Terminal.
-4. Run: javac *.java
-5. Run: java Main
-
-This version uses simple Java classes, ArrayList, Swing buttons, JOptionPane,
-try/catch and file handling.
+HOSPITAL MANAGEMENT SYSTEM
 
 Included:
 - Add, view, search and delete patients
@@ -25,7 +15,3 @@ OOP concepts:
 - Interface: Manageable
 - Exception handling: try/catch for invalid age and other input errors
 
-Student note:
-This is a simple learning version. It does not yet include update records,
-appointment deletion, billing, or a polished dashboard. Add these features
-after understanding the current code, and confirm requirements with your teacher.
